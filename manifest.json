@@ -1,0 +1,15 @@
+{
+  "version": "V10",
+  "files": [
+    {
+      "src": "karaoke.py",
+      "dst": "opt/karaoke/karaoke.py",
+      "sha256": "8e78327a309a484555d9fb446f6664616ddf41af183c7a4b14bf10190f4af70a"
+    },
+    {
+      "src": "videoke-sync.py",
+      "dst": "usr/local/bin/videoke-sync.py",
+      "sha256": "64fa882a2b1a1f48cee945e7edbf9403686e4d171ca71a1e37b37c8a9d6d85ba"
+    }
+  ]
+}
